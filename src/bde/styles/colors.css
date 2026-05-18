@@ -1,0 +1,61 @@
+/* Color Theme Configuration - Simplified */
+/* Main colors used in CraftEdge design */
+
+:root {
+  /* Primary Brand Color - Blue */
+  --color-primary: #3b82f6;
+
+  /* Secondary Brand Color - Brown (Main color for sidebar) */
+  --color-secondary: #5F473B;
+
+  /* Light Brown Background */
+  --color-light-brown: #f7f4f2;
+
+  /* Dark Text Color */
+  --color-dark: #2E2622;
+
+  /* Brown Text Color */
+  --color-brown-text: #6D6059;
+
+  /* White */
+  --color-white: #ffffff;
+
+  /* Gray/Neutral */
+  --color-gray: #666666;
+  --color-border: #d9d9d9;
+
+  /* Semantic Colors */
+  --color-success: #22c55e;
+  --color-error: #ef4444;
+  --color-warning: #eab308;
+
+  /* Background Colors */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f7f4f2;
+  --bg-page: #f5f5f5;
+
+  /* Text Colors */
+  --text-primary: #2E2622;
+  --text-secondary: #6D6059;
+  --text-light: #999999;
+  --text-inverse: #ffffff;
+
+  /* Sidebar */
+  --sidebar-bg: #5F473B;
+  --sidebar-text: #ffffff;
+  --sidebar-hover: #4a3a2e;
+  --sidebar-active: #4a3a2e;
+
+  /* Border */
+  --border-color: #d9d9d9;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+
+  --card-border: #e8e1dc;
+  --card-divider: #efe8e3;
+  --soft-bg: #faf7f5;
+  --topbar-bg: #f8f5f3;
+}
